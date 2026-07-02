@@ -1,0 +1,139 @@
+MapFormat: 12
+
+RequiresMod: ra
+
+Title: Deathrace 2
+
+Author: Pinkthoth/Materia
+
+Tileset: INTERIOR
+
+MapSize: 57,57
+
+Bounds: 1,1,55,55
+
+Visibility: Lobby, MissionSelector
+
+Categories: Minigame
+
+LockPreview: True
+
+Players:
+	PlayerReference@Neutral:
+		Name: Neutral
+		OwnsWorld: True
+		NonCombatant: True
+		Faction: england
+	PlayerReference@golden:
+		Name: golden
+		NonCombatant: True
+		Color: E8D830
+	PlayerReference@england:
+		Name: england
+		NonCombatant: True
+		Faction: england
+	PlayerReference@france:
+		Name: france
+		NonCombatant: True
+		Faction: france
+	PlayerReference@germany:
+		Name: germany
+		NonCombatant: True
+		Faction: germany
+	PlayerReference@russia:
+		Name: russia
+		NonCombatant: True
+		Faction: russia
+	PlayerReference@ukraine:
+		Name: ukraine
+		NonCombatant: True
+		Faction: ukraine
+	PlayerReference@Creeps:
+		Name: Creeps
+		NonCombatant: True
+		Faction: england
+		Enemies: Multi0, Multi3, Multi2, Multi1
+	PlayerReference@Multi0:
+		Name: Multi0
+		Playable: True
+		Faction: Random
+		LockSpawn: True
+		Spawn: 1
+		LockTeam: True
+		Team: 1
+	PlayerReference@Multi1:
+		Name: Multi1
+		Playable: True
+		Faction: Random
+		LockSpawn: True
+		Spawn: 2
+		LockTeam: True
+		Team: 1
+	PlayerReference@Multi2:
+		Name: Multi2
+		Playable: True
+		Faction: Random
+		LockSpawn: True
+		Spawn: 3
+		LockTeam: True
+		Team: 2
+	PlayerReference@Multi3:
+		Name: Multi3
+		Playable: True
+		Faction: Random
+		LockSpawn: True
+		Spawn: 4
+		LockTeam: True
+		Team: 2
+
+Actors:
+	spwn3: waypoint
+		Owner: Neutral
+		Location: 38,45
+	spwn4: waypoint
+		Owner: Neutral
+		Location: 45,38
+	spwn1: waypoint
+		Owner: Neutral
+		Location: 10,17
+	spwn2: waypoint
+		Owner: Neutral
+		Location: 17,10
+	pl2wf: waypoint
+		Owner: Neutral
+		Location: 56,3
+	pl3wf: waypoint
+		Owner: Neutral
+		Location: 56,4
+	pl1wf: waypoint
+		Owner: Neutral
+		Location: 56,3
+	pl4wf: waypoint
+		Owner: Neutral
+		Location: 56,4
+	gotohere: waypoint
+		Owner: Neutral
+		Location: 56,1
+	Actor240: maptile3
+		Owner: Neutral
+		Location: 52,4
+	Actor248: mpspawn
+		Owner: Neutral
+		Location: 10,17
+	Actor249: mpspawn
+		Owner: Neutral
+		Location: 17,10
+	Actor250: mpspawn
+		Owner: Neutral
+		Location: 38,45
+	Actor251: mpspawn
+		Owner: Neutral
+		Location: 45,38
+
+Rules: Rules.yaml, rules-main.yaml, dr_rul.yaml
+
+Sequences: Sequences.yaml, dr_seq.yaml
+
+Weapons: Weapons.yaml, dr_weapons.yaml
+
+Voices: Voices.yaml

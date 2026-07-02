@@ -1,0 +1,268 @@
+jeep2:
+	idle:
+		Filename: jeep.shp
+		Facings: 32
+		UseClassicFacings: True
+		Scale: 1.4
+	idlebggy:
+		Filename: bggy.shp
+		Facings: 32
+		UseClassicFacings: True
+		Scale: 1.4
+	idlejeep:
+		Filename: jeep.shp
+		Facings: 32
+		UseClassicFacings: True
+		Scale: 1.4
+	idlehumvee:
+		Filename: humvee.shp
+		Facings: 32
+		UseClassicFacings: True
+		Scale: 1.4
+	turret:
+		Filename: jeep.shp
+		Start: 32
+		Facings: 32
+		UseClassicFacings: True
+		Scale: 1.4
+	muzzle:
+		Filename: minigun.shp
+		Length: 6
+		Facings: 8
+		Scale: 1.4
+	turretflk:
+		Filename: ftrk.shp
+		Start: 32
+		Facings: 32
+		UseClassicFacings: True
+		Scale: 1.4
+	muzzleflk:
+		Filename: gunfire2.shp
+		Length: 2
+		Scale: 1.4
+	turret-ltnk:
+		Filename: 1tnk.shp
+		Start: 32
+		Facings: 32
+		UseClassicFacings: True
+		Scale: 1.4
+	muzzleltnk:
+		Filename: gunfire2.shp
+		Length: 2
+		Scale: 1.4
+	turret-mtnk:
+		Filename: 2tnk.shp
+		Start: 32
+		Facings: 32
+		UseClassicFacings: True
+		Scale: 1.4
+	muzzlemtnk:
+		Filename: gunfire2.shp
+		Length: 5
+		Scale: 1.4
+	spinner:
+		Filename: ttnk.shp
+		Start: 32
+		Length: 32
+		Scale: 1.4
+	turret-mlrs:
+		Filename: katya.shp
+		Start: 32
+		Facings: 32
+		UseClassicFacings: True
+		Scale: 1.4
+	empty-aim:
+		Filename: katya.shp
+		Start: 64
+		Facings: 32
+		UseClassicFacings: True
+		Scale: 1.4
+	aim:
+		Filename: katya.shp
+		Start: 64
+		Facings: 32
+		UseClassicFacings: True
+		Scale: 1.4
+	icon:
+		Filename: jeepicon.shp
+	
+jeep:
+	Defaults:
+		Filename: jeep.shp
+	empicon:
+		Filename: dricons.shp
+		Start: 0
+	hasteicon:
+		Filename: dricons.shp
+		Start: 1
+	repairicon:
+		Filename: dricons.shp
+		Start: 2
+	cloakicon:
+		Filename: dricons.shp
+		Start: 3
+	shroudicon:
+		Filename: dricons.shp
+		Start: 4
+	ironicon:
+		Filename: ironicon.shp
+	pdoxicon:
+		Filename: pdoxicon.shp
+	active:
+    	Filename: empty.shp
+		Start: 0
+		Offset: 0, 0
+		ZOffset: -10000
+
+ammobox1:
+	Defaults:
+		Filename: ammobox1.shp
+	idle:
+	land:
+
+ammobox2:
+	Defaults:
+		Filename: ammobox2.shp
+	idle:
+	land:
+
+ammobox3:
+	Defaults:
+		Filename: ammobox3.shp
+	idle:
+	land:
+	
+hlbox:
+	Defaults:
+		Filename: hlbox.shp
+	idle:
+	land:
+	
+nkbox:
+	Defaults:
+		Filename: nkbox.shp
+	idle:
+	land:
+	
+pwrbox:
+	idle:
+		Filename: pwrbox.int
+	land:
+		Filename: pwrbox.int
+		
+explosion:
+	pulse_explosion:
+		Filename: pulsefx2.shp
+		BlendMode: Additive
+		Tick: 80
+		
+empsparks:
+	emp-overlay:
+		Filename: emp_fx01.shp
+		Offset: 0, 0, 24
+		ZOffset: 2c00
+		Length: *
+		BlendMode: Additive
+		
+empbomb: atomic
+	up:
+		Filename: atomicup.shp
+		Length: *
+		ZOffset: 1023
+	down:
+		Filename: atomicdn.shp
+		Length: *
+		ZOffset: 1023
+		
+dricons:
+	Defaults:
+		Filename: dricons.shp
+	empicon:
+		Start: 0
+	hasteicon:
+		Start: 1
+	repairicon:
+		Start: 2
+	cloakicon:
+		Start: 3
+	shroudicon:
+		Start: 4
+		
+pips:
+	Defaults:
+		Filename: pips.shp
+	armpip:
+		Filename: newpips.shp
+		Start: 0
+	hastepip:
+		Filename: newpips.shp
+		Start: 1
+	reloadpip:
+		Filename: newpips.shp
+		Start: 2
+	nukepip:
+		Filename: newpips.shp
+		Start: 3
+	lvscntr0:
+		Filename: numpips.shp
+		Start: 0
+	lvscntr1:
+		Filename: numpips.shp
+		Start: 1
+	lvscntr2:
+		Filename: numpips.shp
+		Start: 2
+	lvscntr3:
+		Filename: numpips.shp
+		Start: 3
+	lvscntr4:
+		Filename: numpips.shp
+		Start: 4
+	lvscntr5:
+		Filename: numpips.shp
+		Start: 5
+	lvscntr6:
+		Filename: numpips.shp
+		Start: 6
+	lvscntr7:
+		Filename: numpips.shp
+		Start: 7
+	lvscntr8:
+		Filename: numpips.shp
+		Start: 8
+	lvscntr9:
+		Filename: numpips.shp
+		Start: 9
+	lvscntr10:
+		Filename: numpips.shp
+		Start: 10
+	lvscntr11:
+		Filename: numpips.shp
+		Start: 11
+	lvscntr12:
+		Filename: numpips.shp
+		Start: 12
+	lvscntr13:
+		Filename: numpips.shp
+		Start: 13
+	lvscntr14:
+		Filename: numpips.shp
+		Start: 14
+	lvscntr15:
+		Filename: numpips.shp
+		Start: 15
+	lvscntr16:
+		Filename: numpips.shp
+		Start: 16
+	lvscntr17:
+		Filename: numpips.shp
+		Start: 17
+	lvscntr18:
+		Filename: numpips.shp
+		Start: 18
+	lvscntr19:
+		Filename: numpips.shp
+		Start: 19
+	lvscntr20:
+		Filename: numpips.shp
+		Start: 20
